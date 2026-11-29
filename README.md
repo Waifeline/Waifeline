@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hi, I'm Huy (Tofu) — Mobile Engineer" width="100%"/>
+<img src="./assets/banner.svg" alt="Hi, I'm Waifeline — Mobile Engineer" width="100%"/>
 
 <a href="mailto:hpq.huy99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Based_in-Vietnam-DA251D?style=for-the-badge" alt="Vietnam"/>
