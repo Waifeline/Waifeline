@@ -56,22 +56,6 @@ I'm a mobile engineer who likes building apps that feel **fast, intuitive, and b
 ![SPM](https://img.shields.io/badge/Swift_Package_Manager-F05138?style=flat-square&logo=swift&logoColor=white)
 ![CocoaPods](https://img.shields.io/badge/CocoaPods-EE3322?style=flat-square&logo=cocoapods&logoColor=white)
 
-## 📌 Featured projects
-
-| Project | What it is |
-| --- | --- |
-| [**KHRepo**](https://github.com/Waifeline/KHRepo) | Sample iOS app showing MVVM with Combine |
-| [**flagship-kmp**](https://github.com/Waifeline/flagship-kmp) | Kotlin Multiplatform playground |
-| [**DSA**](https://github.com/Waifeline/DSA) | Data structures & algorithms practice in Swift |
-| [**KHCameraController**](https://github.com/Waifeline/KHCameraController) | Custom camera controller for iOS |
-
-## 📊 GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Waifeline&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Waifeline&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</div>
-
 ---
 
 <div align="center">
